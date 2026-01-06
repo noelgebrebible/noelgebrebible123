@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noel Gebre | Bible & Jesus</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #ffd369;
+      margin-bottom: 15px;
+    }
+    .verse {
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: rgba(0,0,0,0.3);
+      margin-top: 60px;
+    }
+    a {
+      color: #ffd369;
+      text-decoration: none;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Noel Gebre</h1>
+    <p>Jesus • Bible • Faith • Hope</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>Welcome to <strong>Noel Gebre Bible</strong>. This website is made to help you grow closer to Jesus Christ through the Word of God. Take your time, read the Bible verses, and feel God’s peace.</p>
+    </div>
+
+    <div class="card">
+      <h2>Jesus in Images</h2>
+      <p>These images are meant to help you reflect on the life, love, and sacrifice of Jesus Christ.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Jesus_Christ_-_Cristo_redentor.jpg" alt="Jesus Christ" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Jesus_Christ_Pantocrator.jpg" alt="Jesus Christ Pantocrator" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Sermon_on_the_Mount_Carl_Bloch.jpg" alt="Jesus teaching" />
+    </div>
+
+    <div class="card">
+      <h2>Bible Verses</h2>
+      <p class="verse">“For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.” – John 3:16</p>
+      <p class="verse">“The Lord is my shepherd; I shall not want.” – Psalm 23:1</p>
+      <p class="verse">“I can do all things through Christ who strengthens me.” – Philippians 4:13</p>
+      <p class="verse">“Trust in the Lord with all your heart and lean not on your own understanding.” – Proverbs 3:5</p>
+      <p class="verse">“Jesus said, ‘I am the way and the truth and the life.’” – John 14:6</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you want to reach out, you can email me:</p>
+      <p><strong>Email:</strong> <a href="mailto:noelangesom740@gmail.com">noelangesom740@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Noel Gebre • All Glory to God ✝️</p>
+  </footer>
+
+</body>
+</html>
